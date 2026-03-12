@@ -35,7 +35,7 @@ const Blogs = () => {
   const fetchBlogs = async () => {
 
     try {
-      const res = await fetch("http://localhost:8000/blogs");
+      const res = await fetch("https://my-portfolio-xyn8.onrender.com/blogs");
       const data = await res.json();
       setBlogs(data);
     } catch (error) {
@@ -48,7 +48,7 @@ const Blogs = () => {
 
     try {
 
-      await fetch("http://localhost:8000/blogs", {
+      await fetch("https://my-portfolio-xyn8.onrender.com/blogs", {
         method: "POST",
         headers: {
           "Content-Type": "application/json"
@@ -75,7 +75,7 @@ const Blogs = () => {
 
     try {
 
-      await fetch(`http://localhost:8000/blogs/${id}`, {
+      await fetch(`https://my-portfolio-xyn8.onrender.com/${id}`, {
         method: "DELETE"
       });
 
